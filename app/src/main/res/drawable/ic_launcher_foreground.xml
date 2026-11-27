@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Simple mouse silhouette, centered within the adaptive-icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C66,30 75,40 75,54 L75,70 C75,82 66,90 54,90 C42,90 33,82 33,70 L33,54 C33,40 42,30 54,30 Z" />
+
+    <!-- Center divider line between left/right buttons -->
+    <path
+        android:strokeColor="#2C2C2A"
+        android:strokeWidth="1.5"
+        android:pathData="M54,34 L54,52" />
+
+    <!-- Scroll wheel -->
+    <path
+        android:fillColor="#2C2C2A"
+        android:pathData="M51,36 L57,36 L57,46 L51,46 Z" />
+</vector>

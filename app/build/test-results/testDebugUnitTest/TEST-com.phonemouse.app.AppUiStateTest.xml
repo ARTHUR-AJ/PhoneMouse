@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.phonemouse.app.AppUiStateTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-25T07:20:43.782Z" hostname="arthur-Latitude-E7270" time="3.514">
+  <properties/>
+  <testcase name="selectingButtonsOnly_updatesStyle" classname="com.phonemouse.app.AppUiStateTest" time="3.332"/>
+  <testcase name="notChoosingAColour_leavesThemeUnchanged" classname="com.phonemouse.app.AppUiStateTest" time="0.002"/>
+  <testcase name="defaultStyle_isMouse" classname="com.phonemouse.app.AppUiStateTest" time="0.005"/>
+  <testcase name="choosingBlack_updatesThemeColour" classname="com.phonemouse.app.AppUiStateTest" time="0.005"/>
+  <testcase name="tapToClick_defaultIsOn" classname="com.phonemouse.app.AppUiStateTest" time="0.001"/>
+  <testcase name="defaultThemeColour_isBlue" classname="com.phonemouse.app.AppUiStateTest" time="0.002"/>
+  <testcase name="scrollSpeed_defaultIsOne" classname="com.phonemouse.app.AppUiStateTest" time="0.002"/>
+  <testcase name="sensitivity_defaultIsFive_andCanBeRaised" classname="com.phonemouse.app.AppUiStateTest" time="0.018"/>
+  <testcase name="choosingBlue_updatesThemeColour" classname="com.phonemouse.app.AppUiStateTest" time="0.003"/>
+  <testcase name="hidRegistered_defaultIsFalse" classname="com.phonemouse.app.AppUiStateTest" time="0.006"/>
+  <testcase name="oneFingerScroll_defaultIsOff" classname="com.phonemouse.app.AppUiStateTest" time="0.008"/>
+  <testcase name="swatches_areFiveDistinctColours" classname="com.phonemouse.app.AppUiStateTest" time="0.044"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
